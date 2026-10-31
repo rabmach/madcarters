@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="machiner" name="author">
+    <meta http-equiv="expires" content="43200" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="index,follow" name="robots">
+    <meta content="DORiS - a Debian Openbox desktop restoration system. One kit, one button, 15 minutes, hardened configured bespoke desktop." name="description" />
+    <meta content="debian,openbox,desktop,restoration,linux,keyboard driven,hardened,nftables,apparmor,firefox,helium,privacy,browser setup,net-install" name="keywords" />
+    <link href="https://madcarters.com/DORiS.html" rel="canonical">
+    <link href="scripts/style.css" media="all" rel="stylesheet" type="text/css">
+    <link href="scripts/animate.css" rel="stylesheet" type="text/css">
+    <link href="images/favicon.ico" rel="shortcut icon" type="image/x-icon">
+    <script src="scripts/date_time.js" type="text/javascript"></script>
+    <script defer src="assetts/js/all.js"></script>
+    <script src="scripts/copyright.min.js" type="text/javascript"></script>
+    <script type="text/javascript">
+    <!--
+    function UnCryptMailto(s) {
+        var n = 0;
+        var r = "";
+        for (var i = 0; i < s.length; i++) {
+            n = s.charCodeAt(i);
+            if (n >= 8364) {
+                n = 128;
+            }
+            r += String.fromCharCode(n - 1);
+        }
+        return r;
+    }
+
+    function linkTo_UnCryptMailto(s) {
+        location.href = UnCryptMailto(s);
+    }
+    // -->
+    </script>
+    <title>DORiS - Debian Openbox Desktop Restoration System - MadCarter's</title>
+</head>
+
+<body class="contain" style="background-image:url(images/major-league-movie-1920-x-1080-wallpaper-exhtt272d84vs5sa-3550446678.jpg);">
+    <div class="headfont responsive" style="margin:0 auto;text-align:center;">
+        <span title="no matter where you go, there we are">MadCarter's</span>
+        <div class="animate__animated animate__slideInLeft" style="padding:8px;margin:0 auto;">
+            <h3 style="font-size:0.35em;">
+                <span style="color:orangered;font-size:1.8em;">💥</span>
+                <span style="padding:8px;border: 3px outset #769600;background-color: brown;" class="border">
+                    <a target="_blank" title="DORiS on github" href="https://github.com/rabmach/DORiS">DORiS</a>
+                </span>
+                <span style="color:lime;font-size:1.8em;">🐧</span>
+            </h3>
+        </div>
+    </div>
+
+    <div class="wrapper color6 border">
+        <!--menu-->
+        <nav aria-label="Menu" class="topnav color3 border" id="site-navigation" style="text-align:center;border-radius:8px;">
+            <label aria-label="Menu" for="toggle-mobile-menu">☰</label> <input id="toggle-mobile-menu" type="checkbox">
+            <ul class="navigation" id="main-menu">
+                <li><span>
+                        <i class="fas fa-alarm-clock">
+                        </i>
+                    </span>
+                    <a href="index.html" title="some random guy's website - really you shouldn't even be here in the first place.">Home</a>
+                    <ul>
+                        <li><i class="fa-solid fa-music"></i><a href="astral-weeks.html" title="the best album ever made - van morrison, astral weeks">Astral Weeks</a></li>
+                    </ul>
+                </li>
+                <li><i class="fa-solid fa-graduation-cap"></i>
+                    <a href="https://rabmach.github.io/mappd" title="mappd - how you livin' in usa and what's changing to the good">mappd</a>
+                </li>
+                <li><i class="fa-solid fa-graduation-cap"></i>
+                    <a href="readaberg.html" title="what's better than reading, esp with your kids?">Readaberg</a>
+                </li>
+                <li> <i class="fa-solid fa-puzzle-piece"></i>
+                    <input id="drop-4" type="checkbox">
+                    <label class="toggle" for="drop-4">☰</label>
+                    <a title="nerds has come to mean people/the person that has an advanced knowlege or expertise with a thing and in the case of madcarter's and myself, well, all of the universe is nerddom">Nerdish</a>
+                    <ul>
+                        <li><i class="fa-solid fa-clapperboard"></i>
+                            <a href="highfunction.html" title="linux desktop functionality handy chooser or, what's the point - random flick picker for your undecided pleasure">Chooser</a>
+                        </li>
+                        <li><i class="fa-solid fa-tv"></i>
+                            <a href="random-ltb.html" title="YOU ARE HERE - one click, a random episode of leave it to beaver, straight from the archive">Random LTB</a>
+                        </li>
+                        <li><i class="fa-solid fa-pizza-slice"></i>
+                            <a href="bachelor-chow1.html" title="bachelor-chow and the efficiency of eating when you no longer have anyone too cook for but yourself. Oh, sadness...">Nerd food</a>
+                        </li>
+                        <li><i class="fa-solid fa-person-digging"></i>
+                            <a href="theweight.html" title="records, tapes, cds, and the gear to play it on">The Weight</a>
+                        </li>
+                        <li><i class="fa-solid fa-explosion"></i>
+                            <a href="config.html" title="responsive, private, fast, and interactive Debian desktop">debola</a>
+                        </li><li><i class="fa-solid fa-explosion"></i>
+                            <a  title="DORiS desktop for Debian - you are here">DORiS</a>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    <i class="fas fa-thumbs-up">
+                    </i>
+                    <label class="toggle" for="drop-1">
+                        Danish
+                    </label>
+                    <a href="danish.html" title="ooh, baby">
+                        Danish
+                    </a>
+                    <input id="drop-1" type="checkbox">
+                    </input>
+                </li>
+                <li><i class="fas fa-person-walking">
+                    </i>
+                    <input id="drop-2" type="checkbox">
+                    <label class="toggle" for="drop-2">☰</label>
+                    <a title="wild, man">Groovy</a>
+                    <ul>
+                        <li> <i class="fa-solid fa-beer-mug-empty"></i>
+                            <a href="best-song-today.html" title="best song you will hear today. bet."><span>Best Today</span></a>
+                        </li>
+                        <li> <i class="fa-solid fa-burst"></i>
+                            <a href="why.html" title="you should always be asking why - why is the truth">Yabbut</a>
+                        </li>
+                        <li> <i class="fa-solid fa-mosquito"></i>
+                            <a href="historicalslices.html" title="found some pics of old cassettes and now I call them historical slices, because life">Historical</a>
+                        </li>
+                        <li> <i class="fa-solid fa-atom"></i>
+                            <a href="your-nose-is-freaking-me-out.html" title="you are here">Your Nose</a>
+                        </li>
+                        <li><i class="fa-solid fa-film"></i>
+                            <input id="drop-3" type="checkbox">
+                            <label class="toggle" for="drop-3">☰</label>
+                            <a title="movie reviews, omfg">Reviews</a>
+                            <ul>
+                                <li><i class="fa-regular fa-comment-dots"></i>
+                                    <a href="review-hair-brained.html" title="Movie Review (OMFG!) Hair Brained (2012)">Hair Brained</a>
+                                </li>
+                                <li><i class="fa-regular fa-comment-dots"></i>
+                                    <a href="review-repo-man.html" title="Repo Man (1984) Review, no way">Repo Man</a>
+                                </li>
+                                <li><i class="fa-regular fa-comment-dots"></i>
+                                    <a href="review-rhinestone.html" title="Rhinestone (1984) Review">Rhinestone</a>
+                                </li>
+                                <li><i class="fa-regular fa-comment-dots"></i>
+                                    <a href="review-a-life-less-ordinary.html" title="A Life Less Ordinary (1997) Review, no way">A Life Less Ordinary</a>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+
+                <li> <i class="fa-brands fa-debian">
+                    </i>
+                    <a href="https://www.debian.org/CD/netinst/" target="_blank" title="debian net install ISO for amd64 - do it, it's the universal operating system, btw">Debian</a>
+                    <i class="fa-brands fa-linux">
+                    </i>
+                </li>
+
+                <li><span title="Ya, man hit me up">
+                        <a href="javascript:linkTo_UnCryptMailto('nbjmup;nbdijofsAnbedbsufst/dpn');"><span style="font-size:1.2em;">📪 ⬅</span></a>
+                    </span>
+                </li>
+            </ul>
+        </nav>
+        <!--end menu-->
+
+        <!-- hero section -->
+        <div class="column" style="text-align:center; margin:0 auto;">
+            <h1 class="headfont" style="margin:0 auto;text-align:center;font-size:3em;" title="ka-BAM">
+                <span class="yellow" style="font-size:2.89em;">DORiS</span>
+            </h1>
+            <h3 class="center-div" style="color:#cccc99;">Debian Openbox Restoration System for your Desktop</h3>
+        </div>   
+<!--top images row-->
+                                <section class="columns" style="margin:0 auto;">
+                                    <div class="column" style="text-align:center;">
+                                        <img alt="initial user login welcome message" class="responsive img-hover-zoom" src="images/welcome.jpg" style="border-radius:8px;" title="login welcome message, whiff" />
+                                    </div>
+                                    <div class="column" style="text-align:center;">
+                                        <img alt="DORiS dark themed desktop is pretty" class="responsive" src="images/doris-desktop.jpg" style="border-radius:8px;" title="dahk, pretty, and functional, hot damn!">
+                                       
+                                        </img><br />Looks like one of those general stores from the middle of nowhere around here.
+                                    </div>
+                                    <div class="column" style="text-align:center;">
+                                        <img alt="browser setup welcome message and script" class="responsive" src="images/browsers.jpg" style="border-radius:8px;" title="quick browsah setup, tweaks, security, wicked" />
+                                    </div>
+                                </section>
+
+                                <section class="columns color1 center-div" style="margin:13px;border:1px solid black;border-radius:8px;">
+            <div class="column" style="padding:13px;">
+                <h2 style="color:white;">Fresh net-install. USB stick. One button. 15 minutes. Desktop.</h2>
+                <br />
+                <span class="yellow" style="font-size:2em;">
+                    <a target="_blank" href="https://github.com/rabmach/DORiS" title="DORiS on github - git clone https://github.com/rabmach/DORiS" style="color:yellow;">github.com/rabmach/DORiS</a>
+                </span>
+                <br /><br />
+                <span style="color:white;">Open source. MIT license. Honest documentation. Real bugs, real fixes, real desktop.</span>
+            </div>
+        </section>
+ <!-- what it is -->
+        <p class="border" style="padding:9px;margin:24px;color:white;">
+            <span class="purple"><a href="https://github.com/rabmach/DORiS" title="DORiS on github">DORiS</a></span> is a desktop restoration system for Debian. It takes a bare net-install and, in one command, builds a complete hardened Openbox desktop &mdash; keyboard-driven, privacy-first, wicked function, ready to work in ~15 minutes. It is not a distro. It is not a live image. It is one kit, run from a USB stick, that recreates this fabulous desktop (yours, now!) on any amd64 Debian box.
+        </p>
+
+        <div class="columns color11" style="margin:13px;">
+            <div class="column" style="text-align:center;margin-top:5px;">
+                <img alt="DORiS desktop - Openbox, keyboard-driven, tiled" class="responsive" src="images/doris-desktop.jpg" style="border-radius:8px;" title="the DORiS desktop - Openbox, keyboard-driven, lxpanel for panel and run">
+            </div>
+        </div>
+
+        <!-- the pitch -->
+        <section class="columns color5 center-div" style="margin:13px;border:1px solid black;border-radius:8px;">
+            <div class="column color7" style="padding:9px;">
+                <h2 style="font-size:2.1em;">One stick. One button. Offline.</h2>
+                <br />
+                <h3>Hardened, configured, bespoke desktop.</h3>
+                <br />
+                <h4 class="yellow" style="font-size:1.8em;">ka-BAM.</h4>
+            </div>
+            <div class="column center-div color3 orange" style="font-size:2.1em;padding:13px;">
+                <span class="column color7 center-div" style="margin:22px;border:1px solid black;padding:9px;">
+                    "You compute, don't you? Why don't you use DORiS?"
+                </span>
+            </div>
+        </section>
+
+       
+
+        <!-- how it works -->
+        <h2 style="padding:9px;margin:0 auto;text-align:center;">How it works &mdash; two commands, two halves</h2>
+
+        <section class="columns color5 center-div" style="margin:13px;border:1px solid black;border-radius:8px;">
+            <div class="column color7" style="padding:9px;">
+                <h3>System half</h3>
+                <br />
+                <span class="yellow" style="font-size:1.3em;">sudo ./restore.sh</span>
+                <br /><br />
+                <span>Repos, packages, icons, themes, firewall, DNS, AppArmor, logs, cron &mdash; once per machine</span>
+            </div>
+            <div class="column color3" style="padding:9px;">
+                <h3>Per-user half</h3>
+                <br />
+                <span class="yellow" style="font-size:1.3em;">./user-setup.sh</span>
+                <br /><br />
+                <span>Dotfiles, ~/bin, wallpaper, browser assistant &mdash; once per human</span>
+            </div>
+        </section>
+
+        <p style="padding:9px;margin:0 auto;">
+            The system half backs up every file it touches. The per-user half bakes <strong>$USER</strong> and <strong>$HOSTNAME</strong> into configs &mdash; no hardcoded names, ever. Both halves re-run safely. No framework required: pure bash, zero dependencies, readable end to end in an hour.
+        </p>
+
+        <!-- the desktop -->
+        <h2 style="padding:9px;margin:0 auto;text-align:center;">The desktop &mdash; Openbox, keyboard-first</h2>
+
+        <p style="padding:9px;margin:0 auto;">
+            No desktop environment weight. Openbox is the lightest fully custom keyboard-driven window manager in the Linux ecosystem &mdash; and DORiS makes it friendly. Ships with <strong>fastcompmgr</strong> for optional compositing: transparent terminals, smooth fades, no GPU tax.
+        </p>
+
+        <section class="columns color6" style="margin:13px;border:1px solid black;border-radius:8px;">
+            <div class="column" style="padding:9px;">
+                <h3 class="yellow">Keybinds before you learn them</h3>
+                <ul style="line-height:1.8;">
+                    <li><strong>Win+K</strong> &mdash; KeePassXC</li>
+                    <li><strong>Win+P</strong> &mdash; Pandora (pianobar)</li>
+                    <li><strong>Win+T</strong> &mdash; terminal (Alacritty)</li>
+                    <li><strong>Win+N</strong> &mdash; random music</li>
+                    <li><strong>Win+O</strong> &mdash; reconfig Openbox</li>
+                    <li><strong>Win+F</strong> &mdash; Thunar file manager</li>
+                    <li><strong>Win+U</strong> &mdash; weather</li>
+                    <li><strong>Ctrl+Alt+P</strong> &mdash; random movie picker</li>
+                </ul>
+            </div>
+            <div class="column color7" style="padding:9px;">
+                <h3 class="yellow">Desktop components</h3>
+                <ul style="line-height:1.8;">
+                    <li><strong>Thunar</strong> &mdash; file manager, archive plugin, drag-and-drop</li>
+                    <li><strong>LXPanel</strong> &mdash; taskbar, system tray, alt+F2 run</li>
+                    <li><strong>Alacritty</strong> &mdash; GPU-accelerated terminal</li>
+                    <li><strong>fastcompmgr</strong> &mdash; optional compositing</li>
+                    <li><strong>Starship</strong> &mdash; prompt with git status</li>
+                    <li><strong>Obsidian icons + Arc theme</strong></li>
+                </ul>
+            </div>
+        </section>
+
+<div class="center-div"><img src="images/neon1.jpg" alt="" title=""></div>
+
+        <!-- security -->
+        <h2 style="padding:9px;margin:0 auto;text-align:center;">The security layer &mdash; opinionated by design</h2>
+
+        <section class="columns color1" style="margin:13px;border:1px solid black;border-radius:8px;">
+            <div class="column" style="padding:9px;">
+                <h3 class="yellow">nftables: default-deny inbound and outbound</h3>
+                <p style="color:white;">
+                    Not "permissive until proven bad." <strong>Deny everything, allow only what's needed.</strong>
+                </p>
+                <ul style="color:white;line-height:1.8;">
+                    <li>Outbound: loopback, ICMP, DHCP, NTP, DNS to private ranges, mDNS &mdash; and all TCP</li>
+                    <li>Inbound: nothing. Ever.</li>
+                    <li>The firewall is the first wall. The DNS posture is the second.</li>
+                </ul>
+            </div>
+            <div class="column color7" style="padding:9px;">
+                <h3 class="yellow">DNS: auto-detected, not assumed</h3>
+                <p>DORiS reads the network reality and adapts:</p>
+                <ul style="line-height:1.8;">
+                    <li><strong>Behind a router</strong> (home, office): DNS pinned to the router. Trust is the operator's.</li>
+                    <li><strong>Direct ISP link</strong>: stubby DoT to Cloudflare + Quad9 on localhost. All NM connections pointed at it.</li>
+                    <li><strong>Unknown network</strong>: treated as untrusted. Encrypted DNS enforced.</li>
+                </ul>
+                <p style="margin-top:9px;"><em>systemd-resolved is removed. RA/DHCPv6-pushed DNS entries were silently bypassing the router policy &mdash; gone.</em></p>
+            </div>
+        </section>
+
+        <section class="columns color4" style="margin:13px;border:1px solid black;border-radius:8px;">
+            <div class="column" style="padding:9px;">
+                <h3 class="yellow">AppArmor: audit first, enforce after</h3>
+                <ul style="line-height:1.8;">
+                    <li>Profiles ship in <strong>complain mode</strong> &mdash; log everything, block nothing.</li>
+                    <li>Weekly reminder timer to run <code>aa-logprof</code>, review, then <code>aa-enforce</code>.</li>
+                    <li>Auditd running, journald capped, debsecan weekly CVE scan.</li>
+                </ul>
+            </div>
+            <div class="column color5" style="padding:9px;">
+                <h3 class="yellow">Browser privacy</h3>
+                <ul style="line-height:1.8;">
+                    <li><strong>Firefox</strong>: hardened user.js, DuckDuckGo, DoH (Cloudflare + Quad9), uBlock Origin, ClearURLs, SponsorBlock, Multi-Account Containers, KeePassXC-Browser</li>
+                    <li><strong>Helium</strong>: uBlock built-in, DuckDuckGo, DoH via Quad9, no preloading, no suggestions, MRU tab cycling, zen mode, GTK theme</li>
+                    <li>Browser caches on <code>/mnt/ramdisk</code> &mdash; history never touches disk</li>
+                    <li>Interactive assistant watches each extension install &mdash; no assumptions</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- welcome + browser setup images -->
+        <div class="columns" style="margin:13px;">
+            <div class="column" style="text-align:center;margin-top:5px;">
+                <img alt="DORiS welcome message" class="responsive" src="images/doris-welcome.jpg" style="border-radius:8px;" title="welcome message - keybinds, aliases, security status, credential chores, dad joke">
+                <h5 style="margin-top:11px;color:yellow;">Welcome &mdash; generated from the kit itself</h5>
+            </div>
+            <div class="column" style="text-align:center;margin-top:5px;">
+                <img alt="DORiS browser setup assistant" class="responsive" src="images/doris-browsers.jpg" style="border-radius:8px;" title="browser assistant - launches, watches, configures, installs extensions">
+                <h5 style="margin-top:11px;color:yellow;">Browser assistant &mdash; interactive, watches until installed</h5>
+            </div>
+        </div>
+
+        <!-- the package suite -->
+        <h2 style="padding:9px;margin:0 auto;text-align:center;">The package suite &mdash; chosen, not accumulated</h2>
+
+        <p style="padding:9px;margin:0 auto;">
+            191 packages, each one picked. Not a desktop environment's 800+ &mdash; a curated set that works together.
+        </p>
+
+        <section class="columns color3" style="margin:13px;border:1px solid black;border-radius:8px;">
+            <div class="column" style="padding:9px;">
+                <h3 class="yellow">Email</h3>
+                <p><strong>Claws Mail</strong> &mdash; the most reliable desktop email client in the Linux ecosystem. Bogofilter (spam), fancy plugin (HTML), PGP/MIME, vCalendar. Stable since 1997. It does not surprise you.</p>
+            </div>
+            <div class="column color7" style="padding:9px;">
+                <h3 class="yellow">Security</h3>
+                <p><strong>KeePassXC</strong> + <strong>seahorse</strong> + <strong>gnome-keyring</strong>. Passwords, GPG keys, session credentials. Browser extension talks to KeePassXC. ~/bin/nbp appends passwords to the GPG store.</p>
+            </div>
+        </section>
+
+        <section class="columns color5" style="margin:13px;border:1px solid black;border-radius:8px;">
+            <div class="column" style="padding:9px;">
+                <h3 class="yellow">Media</h3>
+                <p><strong>mpv</strong> (hardware-accelerated), <strong>audacious</strong>, <strong>gimp</strong>, <strong>ffmpeg</strong>, <strong>imagemagick</strong>, <strong>yt-dlp</strong>, <strong>simplescreenrecorder</strong>. All chosen for reliability, not novelty.</p>
+            </div>
+            <div class="column color6" style="padding:9px;">
+                <h3 class="yellow">Development</h3>
+                <p><strong>Geany</strong> + <strong>Sublime Text</strong> + <strong>git</strong> + <strong>GitHub Desktop</strong> + <strong>ripgrep</strong> + <strong>meld</strong>. All keyboard-driven, all integrated.</p>
+            </div>
+        </section>
+
+        <section class="columns color2" style="margin:13px;border:1px solid black;border-radius:8px;">
+            <div class="column" style="padding:9px;">
+                <h3 class="yellow">System monitoring</h3>
+                <p><strong>htop</strong>, <strong>btop</strong>, <strong>inxi</strong>, <strong>powertop</strong>, <strong>smartmontools</strong>, <strong>s-tui</strong>. All available from ~/bin scripts and the welcome screen.</p>
+            </div>
+            <div class="column color4" style="padding:9px;">
+                <h3 class="yellow">The cross-functionality layer</h3>
+                <p>gpicview opens from Thunar. ffmpegthumbnailer makes video thumbnails in Thunar. seahorse manages GPG keys used by claws-mail, ~/bin/nbp, and git signing. KeePassXC talks to Firefox and Helium via browser extension. pianobar controlled from ~/bin/tunes, keybound to Win+N. notification-daemon: any script can <code>notify-send</code> to the desktop.</p>
+            </div>
+        </section>
+
+        <!-- human factors -->
+        <h2 style="padding:9px;margin:0 auto;text-align:center;">The human factors</h2>
+
+        <p style="padding:9px;margin:0 auto;">
+            DORiS respects how humans actually use a computer. Keyboard-driven by default, mouse available &mdash; not the other way around. Welcome screen at login, not a splash screen. Browser setup is interactive &mdash; you launch, you close, you watch. Credentials listed in logical order: KeePassXC first (create database), then email, then FTP, then GitHub. The kit is <span class="yellow">capturable</span> &mdash; <code>tools/capture.sh</code> rebuilds the kit from a live box. Your configuration is code, not a feeling.
+        </p>
+
+        <!-- the numbers -->
+        <section class="columns color7" style="margin:13px;border:1px solid black;border-radius:8px;">
+            <div class="column" style="padding:9px;">
+                <h3 class="yellow" style="text-align:center;">The numbers</h3>
+                <ul style="line-height:2;">
+                    <li><strong>Packages in core.list:</strong> 191</li>
+                    <li><strong>System half runtime:</strong> ~10-20 minutes</li>
+                    <li><strong>Per-user half runtime:</strong> ~5 minutes</li>
+                    <li><strong>Total end-to-end:</strong> ~15 minutes</li>
+                    <li><strong>Bugs found and fixed:</strong> 11</li>
+                </ul>
+            </div>
+            <div class="column color5" style="padding:9px;">
+                <h3 class="yellow" style="text-align:center;">More numbers</h3>
+                <ul style="line-height:2;">
+                    <li><strong>Firewall posture:</strong> default-deny in AND out</li>
+                    <li><strong>DNS modes:</strong> 3 (router / encrypted DoT / untrusted)</li>
+                    <li><strong>Browser configs:</strong> 2 (Firefox + Helium)</li>
+                    <li><strong>Framework dependencies:</strong> 0 (pure bash)</li>
+                    <li><strong>Test users verified:</strong> many, all clean</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- what it is NOT -->
+        <p class="border color3" style="padding:9px;margin:24px;color:white;">
+            <strong>What DORiS is NOT:</strong> A distro. A menu of desktop choices. A cloud service. Wayland-ready. For Linux newcomers. It is a restore system for Debian trixie that recreates one curated way of computing. Opinionated by design.
+        </p>
+
+        <!-- call to action -->
+     
+
+        <p style="padding:9px;margin:0 auto;text-align:center;">
+            <em>You compute, don't you? Why don't you use DORiS?</em>
+        </p>
+
+        <!-- the path -->
+        <p class="border color4" style="padding:9px;margin:24px;color:white;">
+            <strong>The path:</strong> Net-install Debian trixie. Reboot, login as root, install <code>aptitude</code>, <code>sudo</code>, <code>git</code>. Visudo to give the user sudo. Log out and back in as regular user, clone the repo and run: <code>sudo ./restore.sh</code> and then <code>./user-setup.sh</code> &mdash; reboot, login. Welcome message gives a ton of handy info and offers browser setup for Firefox and Helium to include preconfigured profiles, handy extensions, and a bit of security. Feedback welcomed, encouraged.
+        </p>
+
+        <h3 class="noshow" style="text-align:center; padding:12px;color:#cccc99;">One stick. One button. Offline. ka-BAM.</h3>
+
+        <footer class="columns">
+            <div class="plugin-copyright" data-beginning="1999" data-format="1" data-owner="MadCarter's">
+				<!--jason kim script-->
+				</div>
+				
+        </footer><br /><div style="text-align:center;">Background image from the movie<a href="https://tubitv.com/movies/499444/major-league" title="Major League, go watch it">&nbsp;Major League</a>.</div>
+    </div>
+    <p>&nbsp;</p>
+</body>
+
+</html>

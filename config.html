@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="machiner" name="author" />
+    <meta http-equiv="expires" content="43200" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="index,follow" name="robots" />
+    <meta content="Configs and whatnot for wicked Debian and openbox linux desktop with scripts and aliases and wicked functionality" name="description" />
+    <meta content="debian openbox desktop,configure debian, linux debian desktop, bash aliases, bash functions, openbox, openbox scripts, linux keybinds, openbox keybinds,desktop paradigm, handy functionality, desktop goodness" name="keywords" />
+    <link href="https://madcarters.com/config.html" rel="canonical" />
+    <link href="scripts/animate.css" rel="stylesheet" />
+    <link href="images/favicon.ico" rel="shortcut icon" type="image/x-icon" />
+
+    <link href="scripts/style.css" media="all" rel="stylesheet" type="text/css" />
+    <link href="scripts/animate.css" rel="stylesheet" type="text/css" />
+    <link href="images/favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <script src="scripts/date_time.js" type="text/javascript">
+    </script>
+     <script defer src="assetts/js/all.js"></script>
+    <script src="scripts/copyright.min.js" type="text/javascript">
+    </script>
+    <!--<script type="text/javascript">
+    if (screen.width <= 699) {
+        document.location = "no.html";
+    }
+    </script>-->
+     <script type="text/javascript">
+    <!--
+    function UnCryptMailto(s) {
+        var n = 0;
+        var r = "";
+        for (var i = 0; i < s.length; i++) {
+            n = s.charCodeAt(i);
+            if (n >= 8364) {
+                n = 128;
+            }
+            r += String.fromCharCode(n - 1);
+        }
+        return r;
+    }
+
+    function linkTo_UnCryptMailto(s) {
+        location.href = UnCryptMailto(s);
+    }
+    // -->
+    </script>
+    <title>
+        Configs for wicked Debian and OpenBox Linux Desktop - MadCarter's
+    </title>
+</head>
+
+<body class="contain"  style="background-image: url(images/palaver.jpg);">
+   <div class="headfont " style="text-align: center;">
+            <span title="no matter where you go, there we are" class="">
+                MadCarters
+            </span>
+            <br/>
+            <div class=" responsive" style="padding:8px;text-align:center;margin:0 auto;">
+                <h3 style="font-size:0.3em;">
+                    <span style="color:orangered;font-size:1.8em;" title="fist-bump, fuk yeah!">
+                        👊🏼
+                    </span>
+                    <span style="padding:8px;border: 3px outset yellow;background-color: brown;" title="you think you're slick">
+                        Desktop Goodness
+                    </span>
+                    <span style="color:blueviolet;font-size:1.8em;padding:8px;" title="not just any pumpkin">
+                        🎃
+                    </span>
+                </h3>
+            </div>
+        </div>
+    <div class="wrapper color6 border">
+        <!--menu-->
+         <nav aria-label="Menu" class="topnav  color2 border" id="site-navigation" style="text-align:center;border-radius:8px;">
+            <label aria-label="Menu" for="toggle-mobile-menu">☰</label> <input id="toggle-mobile-menu" type="checkbox">
+            <ul class="navigation" id="main-menu">
+                <li><span>
+                        <i class="fas fa-alarm-clock">
+                        </i>
+                    </span>
+                    <a href="index.html" title="some random guy's website - really you shouldn't even be here in the first place.">Home</a>
+                    <ul>
+                        <li><i class="fa-solid fa-music"></i><a href="astral-weeks.html" title="the best album ever made - van morrison, astral weeks">Astral Weeks</a></li>
+                    </ul>
+                </li>
+                <li><i class="fa-solid fa-graduation-cap"></i>
+                    <a href="https://rabmach.github.io/mappd" title="mappd - how you livin' in usa and what's changing to the good">mappd</a>
+                </li>
+                <li><i class="fa-solid fa-graduation-cap"></i>
+                    <a href="readaberg.html" title="what's better than reading, esp with your kids?">Readaberg</a>
+                </li>
+                <li> <i class="fa-solid fa-puzzle-piece"></i>
+                    <input id="drop-4" type="checkbox">
+                    <label class="toggle" for="drop-4">☰</label>
+                    <a title="nerds has come to mean people/the person that has an advanced knowlege or expertise with a thing and in the case of madcarter's and myself, well, all of the universe is nerddom">Nerdish</a>
+                    <ul>
+                        <li><i class="fa-solid fa-clapperboard"></i>
+                            <a href="highfunction.html" title="linux desktop functionality handy chooser or, what's the point - random flick picker for your undecided pleasure">Chooser</a>
+                        </li>
+                        <li><i class="fa-solid fa-tv"></i>
+                            <a href="random-ltb.html" title="YOU ARE HERE - one click, a random episode of leave it to beaver, straight from the archive">Random LTB</a>
+                        </li>
+                        <li><i class="fa-solid fa-pizza-slice"></i>
+                            <a href="bachelor-chow1.html" title="bachelor-chow and the efficiency of eating when you no longer have anyone too cook for but yourself. Oh, sadness...">Nerd food</a>
+                        </li>
+                        <li><i class="fa-solid fa-person-digging"></i>
+                            <a href="theweight.html" title="records, tapes, cds, and the gear to play it on">The Weight</a>
+                        </li>
+                        <li><i class="fa-solid fa-explosion"></i>
+                            <a  title="You are here">debola</a>
+                        </li><li><i class="fa-solid fa-explosion"></i>
+                            <a href="DORiS.html" title="DORiS desktop if you use the Linux, Debian">DORiS</a>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    <i class="fas fa-thumbs-up">
+                    </i>
+                    <label class="toggle" for="drop-1">
+                        Danish
+                    </label>
+                    <a href="danish.html" title="ooh, baby">
+                        Danish
+                    </a>
+                    <input id="drop-1" type="checkbox">
+                    </input>
+                </li>
+                <li><i class="fas fa-person-walking">
+                    </i>
+                    <input id="drop-2" type="checkbox">
+                    <label class="toggle" for="drop-2">☰</label>
+                    <a title="wild, man">Groovy</a>
+                    <ul>
+                        <li> <i class="fa-solid fa-beer-mug-empty"></i>
+                            <a href="best-song-today.html" title="best song you will hear today. bet."><span>Best Today</span></a>
+                        </li>
+                        <li> <i class="fa-solid fa-burst"></i>
+                            <a href="why.html" title="you should always be asking why - why is the truth">Yabbut</a>
+                        </li>
+                        <li> <i class="fa-solid fa-mosquito"></i>
+                            <a href="historicalslices.html" title="found some pics of old cassettes and now I call them historical slices, because life">Historical</a>
+                        </li>
+                        <li> <i class="fa-solid fa-atom"></i>
+                            <a href="your-nose-is-freaking-me-out.html" title="you are here">Your Nose</a>
+                        </li>
+                        <li><i class="fa-solid fa-film"></i>
+                            <input id="drop-3" type="checkbox">
+                            <label class="toggle" for="drop-3">☰</label>
+                            <a title="movie reviews, omfg">Reviews</a>
+                            <ul>
+                                <li><i class="fa-regular fa-comment-dots"></i>
+                                    <a href="review-hair-brained.html" title="Movie Review (OMFG!) Hair Brained (2012)">Hair Brained</a>
+                                </li>
+                                <li><i class="fa-regular fa-comment-dots"></i>
+                                    <a href="review-repo-man.html" title="Repo Man (1984) Review, no way">Repo Man</a>
+                                </li>
+                                <li><i class="fa-regular fa-comment-dots"></i>
+                                    <a href="review-rhinestone.html" title="Rhinestone (1984) Review">Rhinestone</a>
+                                </li>
+                                <li><i class="fa-regular fa-comment-dots"></i>
+                                    <a href="review-a-life-less-ordinary.html" title="A Life Less Ordinary (1997) Review, no way">A Life Less Ordinary</a>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+
+                <li> <i class="fa-brands fa-debian">
+                    </i>
+                    <a href="https://www.debian.org/CD/netinst/" target="_blank" title="debian net install ISO for amd64 - do it, it's the universal operating system, btw">Debian</a>
+                    <i class="fa-brands fa-linux">
+                    </i>
+                </li>
+
+                <li><span title="Ya, man hit me up">
+                        <a href="javascript:linkTo_UnCryptMailto('nbjmup;nbdijofsAnbedbsufst/dpn');"><span style="font-size:1.2em;">📪 ⬅</span></a>
+                    </span>
+                </li>
+            </ul>
+        </nav>
+
+            <!-- end menu-->
+                               
+                                <section class="columns noshow" style="border-radius: 8px;margin:13px;">
+                                    <div class="column ">
+                                        <img alt="gnu and the linux for the win" class="responsive animate_hinge" src="images/meditategnu-22.png" style="border-radius:8px;" title="gnu and the linux for the win" />
+                                    </div>
+                                    <div class="column border center-div" >
+                                        <img alt="OpenBox 3 logo" class="responsive" src="images/obmagicw.jpg" style="border-radius:8px;" title="the magic" /><br /><h5 style="margin-top:11px;color: yellow;">The Magic</h5>
+                                    </div>
+                                    <div class="column" style="text-align:center;">
+                                        <img alt="Debian - Universal Operating System logo" class="responsive" src="images/debian-logo-15.png" style="border-radius:8px;" title="Debian - Universal Operating System, your favorite - boy, that red comes at you, huh?" />
+                                    </div>
+                                </section>
+                                <!--end top images row-->
+                                <!-- main body stuff-->
+
+
+
+
+                                
+                               <div class="" style="margin:0 auto;text-align:center;">
+                                <h1 style="width:100%;margin:0 auto;text-align:center;" class="headfont" title="FTW!">Debian & OpenBox</h1>
+                            </div> <h4 class="center-div">lookit all these ridiculous colors OMFG</h4><h4 class="center-div headfont yellow"><a title="debola a one-click action-packed debian and openbox desktop" href="https://github.com/rabmach/debola">Debola</a></h4>
+                            <section class="columns color5 center-div" style="margin:42px;border:1px solid black;">
+                            <div class="column color7" style="padding:9px;">
+                                <h2 style="font-size: 2.1em;" class=" ">Hosted on <a target="_blank" href="https://github.com/rabmach/debola" title="up on github - the debola">github</a>
+                                </h2><br /><h3>tldr</h3>
+                                <br /><h4>net install, reboot, get sudo, clone the repo</h4><br />
+                                 <span class="yellow" title="just clone the repo, chmod +x restore.sh, and then run it - ./restore.sh">git clone https://github.com/rabmach/debola</span>
+                                <br /><br />
+                                <div class="column color6">
+                                <span>cd debola</span>
+                                <br />
+                                <span>chmod +x restore.sh</span>
+                                <br />
+                                <span>./restore.sh</span>
+                            </div>
+                            </div>
+                               <div class="column center-div color3 orange" style="font-size: 3.1em;">
+                               <span class="column color7 center-div" style="margin:22px;border:1px solid black;padding:9px;">"HA! I'm stealing all of your .bash_aliases:)"</span>
+                            </div>
+                        </section>
+
+                               
+
+
+
+                                <p class="border color2 " style="padding:9px;margin:24px;color:white;">
+                                    This mostly adequate mess of a page exists to support your wicked new Debian/Openbox Linux desktop, which, I mean; it's hard not to like. Back up your data, should you care, we're gonna install handy function and reliable whiz-bang that coincides with a keyboard driven paradigm mirroring a holistic kinetic effervescence. All that word-salad, lordy. You'll dig it.
+                                </p>
+
+                                <p style="padding:9px;margin:0 auto;">
+                                    For the new folks, it's only a computer-machine. Bunch of parts packed together with a zillion and 7 ifthenbuts happening ALL OF THE TIME in a heat-regulated enclosure. That's it, really, just ifthenbuts that are on or off and the regulation of such things by other ifthenbuts doing the same. All the words like bus and ram and your mom and hard drive are all just the same words they ever were, like: mount. Heh. I used to love dropping that one in homes after supper building stuff out for folks. Can I say that? Heh, it was always funny.</p>
+                                <h2 style="padding:9px;margin:13px auto;text-align:center;">Behold my outlandish and reliable desktop</h2>
+                                <div style="padding:9px;margin:13px;text-align:center;">
+                                    <a href="images/alanordic.jpg" title="">
+                                        <img alt="" src="images/alanordic.jpg" title="this is what my desktop looks like, notice that gnome app looking the same - ya, awesome. Also, each virtual desktop has a different wallpaper, too, which is nice. Nord(ic) all around" />
+                                    </a>
+                                </div>
+                                <p style="border-radius:12px;padding:14px;margin:24px;background-color: #90828a;" >
+                                    Debola, I call it <span title="I know, right, wtf is this guy?">debola</span> on github, is just <a title="Debian is the Universal Operating System" href="https://www.debian.org/">Debian</a> (the "OS") and <a href="https://github.com/danakj/openbox" title="this is the secret sauce">Openbox</a> (the window manager) and some configs, scripts, and whatnot that takes advantage. You would definitely do more after running the restore script. For example, you may install debsecan (do it) or any number of other packages and set up a ton of other things your own way. Starting here is a pretty good desktop paradigm on your workstation, or, whatever. <span title="HA!">Bespoke</span>; reliable and smooth running. It's easy-as-cake for you to have this, too, because, you know, the linux. Try the script after a net install. See if you don't love this setup. </p>
+                                <p style="padding:9px;margin:0 auto;">
+                                    <strong>See</strong> the
+                                    <a href="#supstu" title="supporting stuff">
+                                        <span  style="padding:2px;">supporting stuff</span>
+                                    </a>
+                                     and let's do it real quick, go grab the
+                                    <a href="https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-13.1.0-amd64-netinst.iso" title="direct AMD64 Debian Net Installer ISO download">
+                                        net-installer iso
+                                    </a>
+                                    . Burn it to a <span title="or check it all out in qemu first">USB stick</span> - I (and soon you) have a handy alias for mintstick, which is pretty awesome:<br />
+                                    <center>
+                                        <strong>alias burn='sudo mintstick -m iso'</strong>
+                                    </center><br />
+                                </p>
+                                <h2 style="padding:9px;margin:0 auto;text-align: center;">Mine is a typically enough partitioned 1TB nvme drive.</h2>
+                                <div class="columns" style="margin:14px;">
+                                    <div class="column" style="padding:22px;margin:0 auto;">How easy - I got that fancy goodness by typing "lll" into a terminal. Huh. Then I got a menu with W-z and grabbed scrot to select the area for a pic instead of messing with the code to present it here. </div>
+                                    <div class="column" style="margin:0 auto; text-align: center;">
+                                        <img alt="my partitions on an nvme drive - debian linux" class="responsive" src="images/drives.jpg" title="my partitions on an nvme drive - debian linux">
+                                        </img></div>
+                                </div>
+                                <p style="padding:9px;margin:0 auto;">
+                                    These configs have been running happily on all of my personal machines, and machines of others, for years. Decades, even, in many cases. Aside from being rediculously fast and reliable it is, alas, equally boring, and, to its end, again; reliable. Yaaaaawn. It's Debian, whaddya want?
+                                </p>
+                                <p style="padding:9px;margin:0 auto;">
+                                    I insist that you take a moment to consider how utterly boring and reliable this setup is on your computer-machine. It runs forever and never quits and everything works always all of the time. WTF!? I know, weird, right? It's real, though. In fact, until this year, it has been forever since I changed much of anything aside from cleaning stuff up. I made it all a little prettier this year (jan '25) and am using <span style="text-decoration: line-through;"> kitty</span>. I may have added a couple more keybinds and scripts for fun and handy. Just little pecks at it, you know? And, I'm not using kitty anymore, but, alacritty. I bounce around a little from time to time.
+                                    <p style="padding:9px;margin:0 auto;">
+                                        Go ahead with that USB stick - boot to it, run the installer; I typically allow root, manual ethernet, targeted kernel, system tools only at software tasksel and for grub: yes, yes, no...reboot. <br /><br /><span class="color3" style="padding:2px;"><strong>UPDATE:</strong></span> Not using grub anymore, but, systemd-boot, which is faster, as stable, and I can add kernel boot arguments just as easily. I turned off secure boot in the BIOS to make it easier, but, you can still employ it and use a shim - how-to's abound. Just arrow down to it at that point in the install, or, not and stick with grub, no worries.
+                                    </p>
+                                    <p style="padding:9px;margin:0 auto;text-align: center;"><img src="images/bootishank.jpg" title="a kernel update added 2 seconds onto the boot time this morning, pffft" alt=""></p>
+                                    <p style="padding:9px;margin:0 auto;">
+                                        Post install I log in as root to install
+                                        <strong>
+                                            sudo
+                                        </strong>
+                                        and
+                                        <strong>
+                                            aptitude
+                                        </strong>
+                                        . Then, I run <strong># visudo</strong> to add the NOPASSWD:ALL argument to the sudo group members and then I add myself to the sudo group: <strong># usermod -a -G sudo $UNAME</strong>. No more password prompts. Many people object to this - pffft, I am the only user on this laptop
+                                    </p>
+                                    <p style="padding:4px;margin-top:9px;margin-bottom:9px;text-align: center;">
+                                        <img src="images/visudo-sudo-group.jpg" title="" alt="screenshot of /etc/sudoers file showing sudo grooup">
+                                    </p>
+                                        <!-- was kevin related -->
+                                        
+                                    <div class=" color5 " style="padding:13px;margin:12px;border:1px solid black;border-radius: 8px;">
+                                        <h2>
+                                            Supporting files and one-clickness now hosted at <a target="_blank" href="https://github.com/rabmach/debola" title="get them at github">github</a>
+                                        </h2>
+                                        <div class="columns">
+                                            <div class="column " style="padding:9px;margin:0 auto;border-radius:8px;">
+                                                <a href="https://github.com/rabmach/debola/tree/master/bin" title="handy supporting desktop scripts for wicked function for ~/bin">
+                                                    scripts for ~/bin (updated)
+                                                </a></div>
+                                            <div class="column " style="padding:9px;margin:0 auto;border-radius:8px;">~/ (home) dot files
+                                                <span style="font-size: 1.25em;">
+                                                    ➡
+                                                </span>
+                                                <a href="https://github.com/rabmach/debola/tree/master/home" title="zip archive of dotfiles like .bashrc and whatnot">
+                                                    .bashrc and whatnot
+                                                </a></div>
+                                        </div>
+                                        <div class="columns">
+                                            <div class="column " style="padding:9px;margin:0 auto;border-radius:8px;"> 
+                                                <a href="https://github.com/rabmach/debola/tree/master/local/share/scripts" title="scripts for thunar and nautilus I found on github">
+                                                    thunar scripts, handy stuff (<a target="_blank" href="https://github.com/cfgnunes/nautilus-scripts" title="where I found the scripts, probably">orig</a>)
+                                                </a><br />
+                                                see the readme
+                                                </div>
+                                            <div class="column " style="padding:9px;margin:0 auto;border-radius:8px;"><a href="https://github.com/rabmach/debola/tree/master/config" title="for ~/.config">.config</a>&nbsp;&nbsp;<span style="font-size: 1.25em;">
+                                                    ➡
+                                                </span>&nbsp;&nbsp;extract dir to ~/.config
+                                            </div>
+                                        </div>
+                                        <p style="padding:9px;margin:0 auto;">
+                                            Here is a terrific weather script that I use all the time. It pipes to an openbox menu, too, if you're into that. Looks great in the terminal
+                                            <span style="font-size: 1.25em;">
+                                                ➡
+                                            </span>
+                                            <a target="_blank" href="https://github.com/uriel1998/weather.sh" title="wicked handy and functional (pretty, too) weather script - need openweather api">
+                                                weather script (now included with bin scripts)
+                                            </a> get your city ID at <a href="https://openweathermap.org/city/4956184" title="shows worcester, ma city code">openweathermap.org</a> - search city and you'll see the city code in the URL
+                                            <br />
+                                            <br />
+                                            Theme
+                                            <span style="font-size: 1.25em;">
+                                                ➡
+                                            </span>
+                                            <a target="_blank" href="https://store.kde.org/p/1267246/" title="wicked Nordic theme, go for it">
+                                                Nordic</a>,<a target="_blank" href="https://github.com/the-zero885/Nord-Openbox-theme" title="nord dark for openbox, wicked">
+                                                Nord-Openbox</a>, <a title="sudo aptitude install obsidian-icon-theme">
+                                                Obsidian-Gray</a> (sic)
+                                            <br />
+                                            <br />
+                                            I use a handy desktop
+                                            <span style="font-size: 1.25em;">
+                                                ➡
+                                            </span>
+                                            <a target="_blank" href="https://forums.bunsenlabs.org/viewtopic.php?id=657" title="different wallpaper on each virtual desktop - linux, feh, openbox">
+                                                wallpaper script
+                                            </a>
+                                            , too, that puts a different image on each virtual desktop. Love it. Requires 2 files which are now included: 1 in the config archive and the other in the bin archive. All you gotta do is edit: <strong>~/.config/wallpapers.cfg</strong> to point to your images. <a href="virt-dkstp-diff-img.mkv" title="quick in action">Check it out</a>.
+                                        </p>
+                                    </div>
+                                    <p style="padding:9px;">
+                                        Have a look at the structure of supporting files, where they go. Restore script puts everything where it needs to be.
+                                        <br />
+                                        <br />
+                                        <div class="columns" style="padding:9px;margin:0 auto;">
+                                            <div class="column">
+                                                
+                                                    <a href="https://github.com/rabmach/debola/tree/master/home" title="dotfiles like .bashrc and whatnot ">
+                                                        ~/
+                                                    </a>
+                                               <br />
+                                                    .bashrc
+                                                <br />
+                                                    .bash_aliases
+                                              <br />
+                                                    .bash_functions
+                                               <br />
+                                                    .profile
+                                               <br />
+                                                    .xinitrc
+                                                <br />
+                                                    .bashcolors
+                                                <br />
+                                                    .gtkrc-2.0
+                                             <br />
+                                                    .fehbg
+                                                <br />
+                                                    .screenlayout/
+                                               <br />
+                                                    films.txt
+                                                <br />
+                                            </div>
+                                            <div class="column">
+                                                ~/.config<br />
+                                                fastfetch/<br />
+                                                Thunar/<br />
+                                                &nbsp; uca.xml<br />
+                                                lxpanel/<br />
+                                                kitty/<br />
+                                                wallpapers.cfg<br />
+                                                starship.toml<br />
+                                                obsession.conf<br />
+                                                openbox<br />
+                                                &nbsp; menu.xml<br />
+                                                &nbsp; autostart<br />
+                                                &nbsp; rc.xml
+                                            </div>
+                                            <div class="column">
+                                              
+                                                    <a href="https://github.com/rabmach/debola/tree/master/bin" title="supporting desktop scripts for wicked function">
+                                                        ~/bin
+                                                    </a>
+                                    <br />
+                                                    kevin
+                                               <br />
+                                                    obamenu.py
+                                             <br />
+                                                    procinfo.pl
+                                               <br />
+                                                <span style="font-weight: bold;padding-left:22px;"><a href="https://github.com/BunsenLabs/bunsen-pipemenus/tree/boron/bin" title="download the originals if you like">Originals</a></span><br />
+                                                    <a title="a bunsen labs script, included">
+                                                        places-pipemenu
+                                                    </a>
+                                              <br />
+                                                    <a title="a bunsen labs script, included">
+                                                        recent.sh
+                                                    </a>
+                                               <br />
+                                                    <a title="an anything picker I made to help me choose movies - see the nerdish > chooser menu</a>">
+                                                        pick.sh
+                                                    </a>
+                                               <br />
+                                                    waldesk
+                                               <br />
+                                                    datemenu.py
+                                               <br />
+                                                    <a title="usage: mkpwd.sh 22 12">
+                                                        mkpwd.sh
+                                                    </a>
+                                               <br />
+                                                    frank
+                                               <br />
+                                                    resz
+                                             <br />
+                                                    color.sh
+                                              <br />
+                                                    lscolors.sh
+                                                <br />
+                                            </div>
+                                            <div class="column">
+                                               
+                                                <br />
+                                              
+                                                    ~/.local/share
+                                             <br /><br />
+                                                    <a href="https://github.com/cfgnunes/nautilus-scripts" title="scripts for thunar I found on github - ok for nautilus, too. Here is a link to original">
+                                                        scripts/
+                                                    </a>
+                                               <br /><br />
+                                               
+                                            </div><h2 class="headfont " style="margin:0 auto; padding:13px;">
+                                                Wait, though, there's more
+                                            </h2>
+                                            <div style="margin:10px 0px 5px 0px;padding:13px;margin:12px;border:1px solid black;border-radius: 8px;">  
+                                                <h2 class="" style="text-align: center;border-top-left-radius: 8px;border-top-right-radius: 8px;">Some of the handy 'inside the box'</h2><br />
+                                                <section class="columns">
+                                                    <!--left column-->
+                                                    <div class="column " style="border-bottom-left-radius:8px; border-bottom-right-radius:8px; margin:0px 4px 0px 0px;">
+                                                        <div class="column">
+                                                            <h2>
+                                                                handy aliases
+                                                            </h2>
+                                                            <span style="font-size:0.8em;">
+                                                                #------------------------------------------////
+                                                                <br />
+                                                                # Package Management:
+                                                                <br />
+                                                                #------------------------------------------////
+                                                                <br />
+                                                                alias <strong>sources</strong>='sudo x-text-editor /etc/apt/sources.list'
+                                                                <br />
+                                                                alias <strong>deb</strong>='sudo dpkg -i'
+                                                                <br />
+                                                                alias <strong>show</strong>='aptitude show'
+                                                                <br />
+                                                                alias <strong>list</strong>='dpkg -L'
+                                                                <br />
+                                                                alias <strong>cpf</strong>='sudo aptitude clean && sudo aptitude purge ~c && sudo aptitude -f install'
+                                                                <br />
+                                                                alias <strong>remove</strong>='sudo apt-get remove --purge'
+                                                                <br />
+                                                                alias <strong>install</strong>='sudo aptitude -y install'
+                                                                <br />
+                                                                alias <strong>apps</strong>='sudo synaptic'
+                                                                <br />
+                                                                alias <strong>search</strong>='aptitude search'
+                                                                <br />
+                                                                alias <strong>update</strong>='sudo aptitude update'
+                                                                <br />
+                                                                alias <strong>upgrade</strong>='sudo aptitude full-upgrade'
+                                                                <br />
+                                                                alias <strong>updoogie</strong>='runwithfeedback upgrading upgrade'
+                                                                <br />
+                                                                alias <strong>devs</strong>="aptitude -F '%p' search '~i -dev$'"
+                                                                <br />
+                                                                alias <strong>devsizes</strong>="aptitude -F '%I %p' search '~i -dev$'"
+                                                                <br />
+                                                                alias <strong>otto</strong>='sudo apt-get autoremove'
+                                                          </span>
+                                                        </div>
+                                                    </div>
+                                                    <!--end left column-->
+                                                    <!--center column-->
+                                                    <div class="column " style="margin:0px 4px 0px 0px;">
+                                                        <div class="column" style="margin-bottom:6px;">
+                                                            <h2>
+                                                                More good
+                                                            </h2>
+                                                            <span style="font-size:0.8em;">
+                                                                function hg() { history | grep "$1"; }
+                                                            </span>
+                                                            <br />
+                                                            <br />
+                                                            <span style="font-size:0.8em;">
+                                                                function cl() {
+                                                                <br />
+                                                                DIR="$*";
+                                                                <br />
+                                                                # if no DIR given, go home
+                                                                <br />
+                                                                if [ $# -lt 1 ]; then
+                                                                <br />
+                                                                DIR=$HOME;
+                                                                <br />
+                                                                fi;
+                                                                <br />
+                                                                builtin cd "${DIR}" && \
+                                                                <br />
+                                                                # use your preferred ls command
+                                                                <br />
+                                                                ls -F --color=auto
+                                                            </span>
+                                                            <br />
+                                                            <br />
+                                                            <span style="font-size:0.8em;">
+                                                                function myps() { ps $@ -u $USER -o pid,%cpu,%mem,bsdtime,command ; }
+                                                            </span>
+                                                        </div>
+                                                        <h2>Yabbah</h2><br />
+                                                        $ cfp - clean's up packages<br />
+                                                        $ nap - suspends they system<br />
+                                                        $ weather - all of it<br />
+                                                        $ src - sources .bashrc<br />
+                                                        $ obr - reconfigs & restarts openbox
+                                                    </div>
+                                                    <!--end center column-->
+                                                    <!--right column-->
+                                                    <div class="column " style="">
+                                                        <div class="column">
+                                                            <h2>
+                                                                <span title="make the world go 'round">Keybinds</span>
+                                                            </h2>
+                                                            <br /><span style="font-size:0.9em;">
+                                                            W-Z - custom main menu
+                                                            <br />
+                                                            W-L - locks the desktop
+                                                            <br />
+                                                            W-S - screenshot menu
+                                                            <br />
+                                                            Print - xfce4-screenshooter
+                                                            <br />
+                                                            W-A - Audacity, playing
+                                                            <br />
+                                                            W-P - Pianobar, playing
+                                                            <br />
+                                                            W-B - x-www-browser (Firefox)
+                                                            <br />
+                                                            W-F - x-file-manager
+                                                            <br />
+                                                            W-E - x-text-editor
+                                                            <br />
+                                                            W-T - x-terminal-emulator (alacritty)
+                                                            <br />
+                                                            W-G - Nexuiz
+                                                            <br />
+                                                            W-M - Claws-Mail
+                                                            <br />
+                                                            W-H - htop
+                                                            <br />
+                                                            W-I - yad icon browser
+                                                            <br />
+                                                            W-K - KeepassXC
+                                                            <br />
+                                                            W-W - LibreOffice Writer
+                                                            <br />
+                                                            W-R - <span title="simplescreenrecorder">ssr</span>, recording<br />
+                                                            C-A-P - flick picker<br /></span>
+                                                        </div>
+                                                    </div>
+                                                </section>
+                                            </div>
+                                            <!-- end right column content-->
+                                          
+                                            <section class="columns" style="margin:10px 0px 5px 0px;">
+                                                <div class="column" style="text-align:center;">
+                                                    <a href="post-install-goodness.txt" title="post install goodness debian trixie">
+                                                        <img alt="debian post install goodness" src="images/2025-11-18_261x153_07:29:17.jpg" title="debian post install goodness" />
+                                                    </a>
+                                                </div>
+                                                <div class="column center-div">
+                                                   <a href="images/wholelogout.jpg" title="whole desktop logout image"><img src="images/logout.jpg" title="sexy logout screen - obsession and openbox"></a><br /><br />Later. <a target="_blank" href="https://www.youtube.com/watch?v=6sIjSNTS7Fs&list=RD6sIjSNTS7Fs&start_radio=1" title="sir duke">Bitches</a>.
+                                                </div>
+                                            </section>
+                                            </section>
+                                        </div>
+                                    </p>
+                                    <footer>
+                                        <div class="plugin-copyright" data-beginning="1999" data-format="1" data-owner="MadCarter's">
+                                            <!--jason kim script-->
+                                        </div>
+                                        <p style="color:#f5f5f5;">This background image Palaver; whether art or artist - gorgeous</p>
+                                    </footer>
+    </div><p>&nbsp;</p>
+    <!-- end main body stuff-->
+    <!--footer-->
+    <!--finish this area-->
+</body>
+
+</html>
+<!-- end footer-->
